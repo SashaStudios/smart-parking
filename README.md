@@ -6,6 +6,12 @@
 
 **[Модуль распознавания](vision/load.py) · [Результаты обучения](docs/recognition/results.csv) · [Сервер](backend/main.py) · [Android-клиент](android/app/src/main/java/com/example/parking)**
 
+## Приложение водителя
+
+![Три экрана Android: карта, выбор парковки и активный таймер](docs/gallery/android.png)
+
+Снимки из дипломной демонстрации. Номер автомобиля заменён на DEMO. Откройте в полном размере: [карта](docs/gallery/map.png) · [выбор зоны](docs/gallery/selected.png) · [активная сессия](docs/gallery/timer.png).
+
 ## Посмотреть работу за минуту
 
 Из корня репозитория в виртуальном окружении Python выполните:

@@ -2,4 +2,3 @@ ultralytics
 easyocr
 opencv-python
 requests
-Pillow

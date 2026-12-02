@@ -1,0 +1,14 @@
+<!-- app/src/main/res/drawable/payment_method_bg.xml -->
+<shape xmlns:android="http://schemas.android.com/apk/res/android"
+    android:shape="rectangle">
+    <solid android:color="@android:color/white"/>
+    <stroke
+        android:width="2dp"
+        android:color="@color/mapFab"/>
+    <corners android:radius="8dp"/>
+    <padding
+        android:left="8dp"
+        android:top="8dp"
+        android:right="8dp"
+        android:bottom="8dp"/>
+</shape>

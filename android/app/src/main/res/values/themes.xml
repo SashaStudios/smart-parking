@@ -1,0 +1,21 @@
+<resources>
+
+    <!-- Базовая тема приложения -->
+    <style name="Theme.Parking" parent="Theme.MaterialComponents.DayNight">
+        <item name="colorPrimary">@color/mapFab</item>
+        <item name="colorPrimaryVariant">@color/mapFab</item>
+        <item name="colorOnPrimary">@android:color/white</item>
+
+        <!-- Если не нужен ActionBar (Toolbar создаём сами) -->
+        <item name="windowActionBar">false</item>
+        <item name="windowNoTitle">true</item>
+    </style>
+
+    <!-- Вариант без ActionBar — можно использовать прямо у Activity -->
+    <style name="Theme.Parking.NoActionBar"
+        parent="Theme.Parking">
+        <item name="windowActionBar">false</item>
+        <item name="windowNoTitle">true</item>
+    </style>
+
+</resources>

@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/itemHistoryRoot"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:paddingTop="8dp"
+    android:paddingBottom="8dp">
+
+    <!-- 1) Время (приезд → отъезд) -->
+    <TextView
+        android:id="@+id/tvItemTimeRange"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="00:00 → 00:00"
+        android:textSize="16sp"
+        android:textColor="@android:color/black" />
+
+    <!-- 2) Номер автомобиля и текст “Парковка: XXX” -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:paddingTop="2dp"
+        android:paddingBottom="2dp">
+
+        <TextView
+            android:id="@+id/tvItemPlate"
+            android:layout_width="0dp"
+            android:layout_weight="1"
+            android:layout_height="wrap_content"
+            android:text="DEMO"
+            android:textSize="14sp"
+            android:textColor="@android:color/darker_gray" />
+
+        <!-- Префикс “Парковка:” и сам ID -->
+        <TextView
+            android:id="@+id/tvItemParkingId"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Парковка: 0001"
+            android:textSize="14sp"
+            android:textColor="@android:color/darker_gray" />
+    </LinearLayout>
+
+    <!-- 3) Сумма к оплате (серым цветом) -->
+    <TextView
+        android:id="@+id/tvItemCharge"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Сумма: 0 ₽"
+        android:textSize="14sp"
+        android:textColor="@android:color/darker_gray" />
+
+    <!-- 4) Разделительная линия -->
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="1dp"
+        android:layout_marginTop="8dp"
+        android:background="@android:color/darker_gray" />
+
+</LinearLayout>

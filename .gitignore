@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+.venv/
+.env
+*.sqlite3
+*.db
+.idea/
+.gradle/
+**/build/
+local.properties
+*.pt
+*.pkl
